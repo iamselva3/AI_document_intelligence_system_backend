@@ -1,0 +1,24 @@
+{
+  "vendor_name": "CloudNine Solutions",
+  "invoice_number": "INV-2024-001",
+  "invoice_date": "2024-03-15",
+  "currency": "USD",
+  "total_amount": 1250.00,
+  "tax_amount": 150.00,
+  "line_items": [
+    {
+      "description": "Premium Network Architecture Design",
+      "quantity": 1,
+      "unit_price": 800.00,
+      "line_total": 800.00
+    },
+    {
+      "description": "Cloud Infrastructure Setup",
+      "quantity": 1,
+      "unit_price": 300.00,
+      "line_total": 300.00
+    }
+  ],
+  "confidence_score": 100,
+  "validation_status": "VALID"
+}
